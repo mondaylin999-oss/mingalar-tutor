@@ -10,6 +10,7 @@
   "scripts": {
     "dev": "node server/index.js --dev",
     "build": "vite build",
+    "build:pages": "node scripts/build-pages.mjs",
     "start": "node server/index.js",
     "seed": "node server/seed.js"
   },
